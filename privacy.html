@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LureX — Privacy Policy</title>
+<style>
+  :root { --bg:#0A1628; --fg:#e8eef7; --muted:#8aa0bd; --accent:#3aa6ff; }
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
+  main{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+  h1{font-size:36px;letter-spacing:-.02em;margin:0 0 8px}
+  .updated{color:var(--muted);margin:0 0 32px}
+  h2{font-size:20px;margin:32px 0 8px}
+  p,li{margin:8px 0}
+  a{color:var(--accent)}
+  footer{margin-top:48px;padding-top:24px;border-top:1px solid #1a2940;color:var(--muted);font-size:14px}
+  .nav a{margin-right:16px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: May 7, 2026</p>
+
+  <p>This Privacy Policy describes how LureX ("we," "the app") handles information when you use our iOS application.</p>
+
+  <h2>What we collect</h2>
+  <ul>
+    <li><strong>Account data.</strong> Email address and password (hashed by Firebase Authentication). We do not see or store your raw password.</li>
+    <li><strong>Profile data you provide.</strong> Display name, avatar photo, and any text you write into the app (posts, notes, captions).</li>
+    <li><strong>Catch & lure data.</strong> Photos you upload, species and lure information, and timestamps for catches you log.</li>
+    <li><strong>Location data.</strong> When you save a fishing spot or share a catch with location enabled, the coordinates of that pin are stored. The app also reads your approximate region (state/country) to localize species suggestions; this is processed on-device.</li>
+    <li><strong>Device data.</strong> Standard diagnostics provided by Apple and Firebase (crash reports, anonymized usage events). No advertising identifiers.</li>
+  </ul>
+
+  <h2>What we don't collect</h2>
+  <ul>
+    <li>We do not sell your data. Ever.</li>
+    <li>We do not run advertising trackers.</li>
+    <li>We do not share your saved fishing spots with anyone unless you explicitly post them.</li>
+    <li>We do not access your contacts, calendars, or microphone.</li>
+  </ul>
+
+  <h2>How we use your data</h2>
+  <ul>
+    <li>To run the app: authenticate you, save your tackle box and angler log, display the social feed.</li>
+    <li>To power AI features: when you use lure or fish identification, the photo is sent to our backend (Firebase Cloud Functions) which calls Anthropic's Claude API to return a result. Photos are not retained by Anthropic for training.</li>
+    <li>To improve the app: aggregate, anonymized usage analytics.</li>
+  </ul>
+
+  <h2>Where data lives</h2>
+  <p>Account, catch, and post data is stored in Google Firebase (Firestore + Firebase Storage) under our project. Firebase is operated by Google LLC; their privacy practices are governed by Google's privacy policy.</p>
+
+  <h2>Third-party services</h2>
+  <ul>
+    <li><strong>Firebase</strong> (Google) — authentication, database, file storage, analytics.</li>
+    <li><strong>Anthropic Claude API</strong> — AI image analysis for lure and fish identification. Photos are sent for inference only and are not used for model training.</li>
+    <li><strong>Open-Meteo</strong> — public weather data. We send approximate coordinates (rounded) to retrieve forecasts. No account or identifier is shared.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>LureX is not directed at children under 13. If you believe a child has created an account, contact us and we will remove it.</p>
+
+  <h2>Your rights</h2>
+  <p>You can delete your account, posts, catches, and uploaded photos at any time from Settings. On request, we will permanently delete all data associated with your account within 30 days.</p>
+
+  <h2>Changes</h2>
+  <p>We may update this policy. Material changes will be announced in-app or by email.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or requests: <a href="mailto:gpaaske@proton.me">gpaaske@proton.me</a></p>
+
+  <footer>
+    <div class="nav">
+      <a href="index.html">Home</a>
+      <a href="support.html">Support</a>
+    </div>
+    © 2026 Justin Bradfield
+  </footer>
+</main>
+</body>
+</html>
